@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" fill="none">
+  <rect x="0.75" y="0.75" width="1198.5" height="268.5" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+
+  <text x="48" y="48" fill="#F0F6FC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">Stack Tecnológico</text>
+  <line x1="48" y1="64" x2="1152" y2="64" stroke="#21262D" stroke-width="1"/>
+
+  <g transform="translate(48, 86)" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="0" y="22" fill="#38BDF8" font-size="14" font-weight="700">FRONTEND &amp; UI</text>
+    <text x="210" y="22" fill="#C9D1D9" font-size="15">TypeScript  ·  JavaScript  ·  React  ·  Tailwind CSS  ·  Vite  ·  HTML5  ·  CSS3</text>
+    <line x1="0" y1="36" x2="1104" y2="36" stroke="#21262D" stroke-width="1"/>
+
+    <text x="0" y="64" fill="#38BDF8" font-size="14" font-weight="700">BACKEND &amp; LENGUAJES</text>
+    <text x="210" y="64" fill="#C9D1D9" font-size="15">Python  ·  FastAPI  ·  Node.js  ·  Express  ·  Java  ·  C++</text>
+    <line x1="0" y1="78" x2="1104" y2="78" stroke="#21262D" stroke-width="1"/>
+
+    <text x="0" y="106" fill="#38BDF8" font-size="14" font-weight="700">IA &amp; EMBEBIDOS</text>
+    <text x="210" y="106" fill="#C9D1D9" font-size="15">OpenCV  ·  Visión Artificial  ·  Automatización de Procesos  ·  Raspberry Pi  ·  HMI</text>
+    <line x1="0" y1="120" x2="1104" y2="120" stroke="#21262D" stroke-width="1"/>
+
+    <text x="0" y="148" fill="#38BDF8" font-size="14" font-weight="700">BASES DE DATOS &amp; TOOLS</text>
+    <text x="210" y="148" fill="#C9D1D9" font-size="15">PostgreSQL  ·  Supabase  ·  MySQL  ·  SQL  ·  PL/pgSQL  ·  Git  ·  GitHub  ·  Excel Avanzado</text>
+  </g>
+</svg>

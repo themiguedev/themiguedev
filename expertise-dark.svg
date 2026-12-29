@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" fill="none">
+  <rect x="0.75" y="0.75" width="1198.5" height="388.5" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+
+  <text x="48" y="48" fill="#F0F6FC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">Experiencia, Logros y Proyectos Destacados</text>
+  <line x1="48" y1="64" x2="1152" y2="64" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Row 1: 3 Cards -->
+  <g transform="translate(48, 86)">
+    <rect width="352" height="128" rx="12" fill="#161B22" stroke="#30363D"/>
+    <text x="22" y="34" fill="#38BDF8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">GESTIÓN INSTITUCIONAL</text>
+    <text x="22" y="60" fill="#F0F6FC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">SISCEBA</text>
+    <text x="22" y="84" fill="#C9D1D9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">Sistema web con control de roles y datos operativos</text>
+    <text x="22" y="104" fill="#8B949E" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5">TypeScript · React · Tailwind · Vite · Supabase</text>
+  </g>
+
+  <g transform="translate(424, 86)">
+    <rect width="352" height="128" rx="12" fill="#161B22" stroke="#30363D"/>
+    <text x="22" y="34" fill="#38BDF8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">PLATAFORMA UNIVERSITARIA</text>
+    <text x="22" y="60" fill="#F0F6FC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">BioCampus-App</text>
+    <text x="22" y="84" fill="#C9D1D9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">Comunidad, mapas universitarios y datos estructurados</text>
+    <text x="22" y="104" fill="#8B949E" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5">TypeScript · React · Tailwind · PostgreSQL</text>
+  </g>
+
+  <g transform="translate(800, 86)">
+    <rect width="352" height="128" rx="12" fill="#161B22" stroke="#30363D"/>
+    <text x="22" y="34" fill="#22D3EE" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">1.ER LUGAR NACIONAL · KURIOS 2026</text>
+    <text x="22" y="60" fill="#F0F6FC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Traductor de Señas IA</text>
+    <text x="22" y="84" fill="#C9D1D9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">Reconocimiento y traducción ES/EN en tiempo real</text>
+    <text x="22" y="104" fill="#8B949E" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5">Python · OpenCV · Raspberry Pi · Embebidos</text>
+  </g>
+
+  <!-- Row 2: 3 Cards -->
+  <g transform="translate(48, 232)">
+    <rect width="352" height="128" rx="12" fill="#161B22" stroke="#30363D"/>
+    <text x="22" y="34" fill="#38BDF8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">APLICACIÓN WEB</text>
+    <text x="22" y="60" fill="#F0F6FC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">control-asistencias</text>
+    <text x="22" y="84" fill="#C9D1D9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">Sistema de control de asistencias para docentes CBA</text>
+    <text x="22" y="104" fill="#8B949E" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5">TypeScript · Gestión Educativa</text>
+  </g>
+
+  <g transform="translate(424, 232)">
+    <rect width="352" height="128" rx="12" fill="#161B22" stroke="#30363D"/>
+    <text x="22" y="34" fill="#38BDF8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">ROBÓTICA · WRO VENEZUELA</text>
+    <text x="22" y="60" fill="#F0F6FC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">CBA-WRO &amp; Portal</text>
+    <text x="22" y="84" fill="#C9D1D9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">Bitácora técnica, evaluación y hub Team Bellas Artes</text>
+    <text x="22" y="104" fill="#8B949E" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5">JavaScript · CSS · HTML5</text>
+  </g>
+
+  <g transform="translate(800, 232)">
+    <rect width="352" height="128" rx="12" fill="#161B22" stroke="#30363D"/>
+    <text x="22" y="34" fill="#22D3EE" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">EXPERIENCIA &amp; FORMACIÓN</text>
+    <text x="22" y="60" fill="#F0F6FC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Coach WRO &amp; Ing. URBE</text>
+    <text x="22" y="84" fill="#C9D1D9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">3 años consecutivos en Fase Nacional WRO (2024–2026)</text>
+    <text x="22" y="104" fill="#8B949E" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5">Colegio Bellas Artes · URBE (2020–2026)</text>
+  </g>
+</svg>
