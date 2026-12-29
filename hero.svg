@@ -24,19 +24,14 @@
   <rect width="1200" height="290" rx="18" fill="url(#glow2)"/>
   <rect x="0.75" y="0.75" width="1198.5" height="288.5" rx="17.25" stroke="#334155" stroke-width="1.5"/>
 
-  <!-- Top badge -->
-  <rect x="64" y="48" width="196" height="30" rx="15" fill="#1E293B" stroke="#3B82F6" stroke-opacity="0.55"/>
-  <circle cx="84" cy="63" r="4.5" fill="#22D3EE"/>
-  <text x="98" y="68" fill="#E2E8F0" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="0.6">ZULIA, VENEZUELA</text>
-
   <!-- Main Name -->
-  <text x="64" y="138" fill="#F8FAFC" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8">Miguelangel Contreras Guillén</text>
+  <text x="64" y="118" fill="#F8FAFC" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8">Miguelangel Contreras Guillén</text>
 
   <!-- Role line -->
-  <text x="64" y="182" fill="#38BDF8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">Computer Engineer  ·  AI, Software, Automation &amp; Data Developer</text>
+  <text x="64" y="166" fill="#38BDF8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">Computer Engineer  ·  AI, Software, Automation &amp; Data Developer</text>
 
   <!-- Subtitle -->
-  <text x="64" y="220" fill="#94A3B8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">TypeScript · React · Python · FastAPI · OpenCV · PostgreSQL · Supabase · Raspberry Pi</text>
+  <text x="64" y="206" fill="#94A3B8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">TypeScript · React · Python · FastAPI · OpenCV · PostgreSQL · Supabase · Raspberry Pi</text>
 
   <!-- Right side quick metrics -->
   <g transform="translate(918, 198)">
@@ -48,5 +43,7 @@
     <rect width="104" height="44" rx="10" fill="#0F172A" stroke="#334155"/>
     <text x="52" y="20" text-anchor="middle" fill="#22D3EE" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">3 Years</text>
     <text x="52" y="35" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">WRO Nat. 24–26</text>
+  </g>
+</svg>
   </g>
 </svg>
